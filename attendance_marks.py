@@ -1,4 +1,4 @@
-print("Enter the number of days attended:")
+
 def a_marks(attendance,total_days):
     attendance_percentage = (attendance / total_days) * 100
     
@@ -15,3 +15,4 @@ def a_marks(attendance,total_days):
         attendance_marks = 0 
 
     return attendance_marks
+print(f"Your attendance marks are: {a_marks(81,100)}")
